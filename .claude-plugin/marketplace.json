@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "boring-video",
+  "owner": {
+    "name": "Rokas Rudzianskas"
+  },
+  "description": "Motion design for coding agents.",
+  "plugins": [
+    {
+      "name": "boring-video",
+      "source": "./",
+      "description": "Make launch films, product updates and visual explainers with a coding agent. Includes boring-video-studio for motion design, music, sound effects and review, plus a Remotion kit for existing projects."
+    }
+  ]
+}

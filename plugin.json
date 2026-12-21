@@ -1,0 +1,44 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "boring-video",
+  "version": "3.0.0",
+  "description": "Make launch films, product updates and visual explainers with a coding agent. Includes boring-video-studio for motion design, music, sound effects and review, plus a Remotion kit for existing projects.",
+  "author": {
+    "name": "Rokas Rudzianskas"
+  },
+  "license": "MIT",
+  "keywords": [
+    "boring-video",
+    "video",
+    "motion-design",
+    "launch-video",
+    "remotion",
+    "animation",
+    "interface-animation",
+    "sound-design",
+    "music"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "boring-video",
+        "shortDescription": "Create launch films, product updates and visual explainers.",
+        "longDescription": "Give boring-video-studio a brief. Shape the script, animate each shot and mix the score with sound effects. Review the finished film and keep the editable source. The plugin also includes a Remotion kit for React projects.",
+        "developerName": "Rokas Rudzianskas",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "defaultPrompt": [
+          "Use boring-video-studio to make a launch video for this app.",
+          "Use boring-video-studio to turn the latest release notes into a short update.",
+          "Use boring-video-studio to show why solar eclipses are rare."
+        ],
+        "brandColor": "#FF4826",
+        "composerIcon": "./docs/brand/mark-512.png",
+        "logo": "./docs/brand/avatar.png"
+      }
+    }
+  }
+}

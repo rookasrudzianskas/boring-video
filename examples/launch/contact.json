@@ -1,0 +1,258 @@
+[
+  {
+    "frame": 34,
+    "action": "Ball hits the white line"
+  },
+  {
+    "frame": 50,
+    "action": "Bubble closes around the ball"
+  },
+  {
+    "frame": 61,
+    "action": "Droplets scatter from the surface"
+  },
+  {
+    "frame": 76,
+    "action": "The glowing grid emerges"
+  },
+  {
+    "frame": 100,
+    "action": "The neon sign cuts in"
+  },
+  {
+    "frame": 150,
+    "action": "Chrome play symbols fill the frame"
+  },
+  {
+    "frame": 200,
+    "action": "The gallery opens"
+  },
+  {
+    "frame": 216,
+    "action": "Earth settles into the corner"
+  },
+  {
+    "frame": 240,
+    "action": "More panels slide in"
+  },
+  {
+    "frame": 282,
+    "action": "The tiles begin to shrink"
+  },
+  {
+    "frame": 295,
+    "action": "The play arrow becomes visible"
+  },
+  {
+    "frame": 300,
+    "action": "The orange B lands"
+  },
+  {
+    "frame": 326,
+    "action": "The wordmark unfolds"
+  },
+  {
+    "frame": 400,
+    "action": "Outlined letters stack around the title"
+  },
+  {
+    "frame": 500,
+    "action": "Angle brackets slide apart"
+  },
+  {
+    "frame": 606,
+    "action": "The first keystroke sounds"
+  },
+  {
+    "frame": 639,
+    "action": "The second word takes shape"
+  },
+  {
+    "frame": 685,
+    "action": "The last letter arrives"
+  },
+  {
+    "frame": 709,
+    "action": "The underline releases the word"
+  },
+  {
+    "frame": 727,
+    "action": "Letters rise above the page"
+  },
+  {
+    "frame": 749,
+    "action": "The first landing compresses the type"
+  },
+  {
+    "frame": 850,
+    "action": "Ink hits the page"
+  },
+  {
+    "frame": 900,
+    "action": "Blue ink becomes the river"
+  },
+  {
+    "frame": 1050,
+    "action": "The spread splits into printing plates"
+  },
+  {
+    "frame": 1140,
+    "action": "The text box enters"
+  },
+  {
+    "frame": 1192,
+    "action": "The river reaches the baseline"
+  },
+  {
+    "frame": 1278,
+    "action": "The last word rounds the bend"
+  },
+  {
+    "frame": 1300,
+    "action": "The sealed envelope slides into view"
+  },
+  {
+    "frame": 1400,
+    "action": "The invitation fills the frame"
+  },
+  {
+    "frame": 1450,
+    "action": "Addresses sweep across the horizon"
+  },
+  {
+    "frame": 1462,
+    "action": "The next name slides in"
+  },
+  {
+    "frame": 1474,
+    "action": "The final name settles"
+  },
+  {
+    "frame": 1499,
+    "action": "The grid of invitations opens"
+  },
+  {
+    "frame": 1523,
+    "action": "The envelope spins into view"
+  },
+  {
+    "frame": 1547,
+    "action": "The envelopes spread out"
+  },
+  {
+    "frame": 1573,
+    "action": "The number resolves"
+  },
+  {
+    "frame": 1600,
+    "action": "The last zero separates from the count"
+  },
+  {
+    "frame": 1614,
+    "action": "The ring becomes a letter"
+  },
+  {
+    "frame": 1864,
+    "action": "The orbital diagram fills the screen"
+  },
+  {
+    "frame": 1936,
+    "action": "The angle appears"
+  },
+  {
+    "frame": 2084,
+    "action": "The camera moves toward Earth"
+  },
+  {
+    "frame": 2150,
+    "action": "The Moon covers the Sun"
+  },
+  {
+    "frame": 2200,
+    "action": "Ice crackles across the white curves"
+  },
+  {
+    "frame": 2250,
+    "action": "The balloon burner flares"
+  },
+  {
+    "frame": 2300,
+    "action": "The neon sign takes the full frame"
+  },
+  {
+    "frame": 2350,
+    "action": "The neon stroke strikes water"
+  },
+  {
+    "frame": 2400,
+    "action": "The sign becomes a timeline clip"
+  },
+  {
+    "frame": 2450,
+    "action": "The playhead crosses into the tennis shot"
+  },
+  {
+    "frame": 2475,
+    "action": "A chrome triangle approaches the playhead"
+  },
+  {
+    "frame": 2525,
+    "action": "The river slides past"
+  },
+  {
+    "frame": 2567,
+    "action": "The ink print comes forward"
+  },
+  {
+    "frame": 2591,
+    "action": "The waveform clears the frame"
+  },
+  {
+    "frame": 2600,
+    "action": "The print fills the screen"
+  },
+  {
+    "frame": 2679,
+    "action": "The ink value is ready to change"
+  },
+  {
+    "frame": 2716,
+    "action": "The selection gives way to new letters"
+  },
+  {
+    "frame": 2750,
+    "action": "Coral ink spreads across the page"
+  },
+  {
+    "frame": 2800,
+    "action": "The B appears on paper"
+  },
+  {
+    "frame": 2900,
+    "action": "Blue glass petals turn"
+  },
+  {
+    "frame": 3000,
+    "action": "Two filmstrips enter"
+  },
+  {
+    "frame": 3100,
+    "action": "The second title settles"
+  },
+  {
+    "frame": 3200,
+    "action": "The final title turns orange"
+  },
+  {
+    "frame": 3250,
+    "action": "The camera enters the tunnel"
+  },
+  {
+    "frame": 3389,
+    "action": "The tunnel folds into the B"
+  },
+  {
+    "frame": 3400,
+    "action": "The closing mark strikes the final chord"
+  }
+]

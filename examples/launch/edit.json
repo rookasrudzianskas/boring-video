@@ -1,0 +1,628 @@
+[
+  {
+    "frame": 0,
+    "kind": "action",
+    "label": "The camera clears the yellow felt",
+    "carry": "Follow the white seam to the court",
+    "motion": "pull back"
+  },
+  {
+    "frame": 34,
+    "kind": "result",
+    "label": "The ball hits the white line",
+    "carry": "Watch the outline flatten on contact",
+    "motion": "squash and rebound"
+  },
+  {
+    "frame": 48,
+    "kind": "effect",
+    "label": "A bubble envelops the ball",
+    "carry": "The rim holds the same center",
+    "motion": "match circle"
+  },
+  {
+    "frame": 67,
+    "kind": "effect",
+    "label": "The bubble tears open",
+    "carry": "The wireframe sphere remains",
+    "motion": "burst"
+  },
+  {
+    "frame": 100,
+    "kind": "action",
+    "label": "A neon stroke falls into water",
+    "carry": "Trace the reflection from the sign to the street",
+    "motion": "draw"
+  },
+  {
+    "frame": 150,
+    "kind": "effect",
+    "label": "Fly through a tunnel of play symbols",
+    "carry": "The orange rails frame the next cut",
+    "motion": "dive"
+  },
+  {
+    "frame": 200,
+    "kind": "product",
+    "label": "Four films enter the frame",
+    "carry": "Earth settles into the top left tile",
+    "motion": "tile",
+    "feature": "Showreel"
+  },
+  {
+    "frame": 230,
+    "kind": "action",
+    "label": "Rows grow around the first four tiles",
+    "carry": "Keep the globe in sight",
+    "motion": "expand"
+  },
+  {
+    "frame": 258,
+    "kind": "result",
+    "label": "The gallery fills the screen",
+    "carry": "The tennis ball returns in miniature",
+    "motion": "recede"
+  },
+  {
+    "frame": 282,
+    "kind": "effect",
+    "label": "The gallery takes the shape of a B",
+    "carry": "The play arrow cuts through the tiles",
+    "motion": "mask"
+  },
+  {
+    "frame": 300,
+    "kind": "brand",
+    "label": "The B turns solid orange",
+    "carry": "The arrow points toward the name",
+    "motion": "settle"
+  },
+  {
+    "frame": 311,
+    "kind": "brand",
+    "label": "Reveal the name",
+    "carry": "The mark slides left as the letters appear",
+    "motion": "unfold",
+    "line": "boring-video",
+    "role": "name",
+    "readable": 337,
+    "read_until": 388,
+    "sample": 358
+  },
+  {
+    "frame": 400,
+    "kind": "copy",
+    "label": "Outline echoes converge on a title",
+    "carry": "Orange fills the background",
+    "motion": "contract",
+    "line": "Motion design",
+    "role": "subject",
+    "readable": 407,
+    "read_until": 485,
+    "sample": 447
+  },
+  {
+    "frame": 500,
+    "kind": "copy",
+    "label": "Two brackets open around the audience",
+    "carry": "The gap between them frames the letters",
+    "motion": "expand",
+    "line": "for coding agents",
+    "role": "audience",
+    "readable": 515,
+    "read_until": 587,
+    "sample": 550
+  },
+  {
+    "frame": 600,
+    "kind": "product",
+    "label": "A blank page replaces the dark field",
+    "carry": "Follow the blue caret",
+    "motion": "wipe",
+    "feature": "Prompt"
+  },
+  {
+    "frame": 606,
+    "kind": "action",
+    "label": "Type the prompt",
+    "carry": "The caret forms an underline",
+    "motion": "type",
+    "line": "Make the word jump",
+    "role": "prompt",
+    "readable": 685,
+    "read_until": 707,
+    "sample": 695
+  },
+  {
+    "frame": 709,
+    "kind": "result",
+    "label": "The last word leaves the sentence",
+    "carry": "The dot trails the letters",
+    "motion": "spring"
+  },
+  {
+    "frame": 749,
+    "kind": "action",
+    "label": "The first landing flattens the word",
+    "carry": "The compressed letters kick back",
+    "motion": "compress"
+  },
+  {
+    "frame": 767,
+    "kind": "effect",
+    "label": "The letters rise at different speeds",
+    "carry": "The dot turns orange",
+    "motion": "arc"
+  },
+  {
+    "frame": 826,
+    "kind": "action",
+    "label": "The letters descend together",
+    "carry": "Follow the word down to its shadow",
+    "motion": "fall"
+  },
+  {
+    "frame": 850,
+    "kind": "result",
+    "label": "The ink strikes the page",
+    "carry": "Blue and orange spread around white lettering",
+    "motion": "splash",
+    "line": "jump",
+    "role": "result",
+    "readable": 864,
+    "read_until": 896,
+    "sample": 883
+  },
+  {
+    "frame": 898,
+    "kind": "effect",
+    "label": "The blue ink becomes a winding river",
+    "carry": "A channel of blue leads into the map",
+    "motion": "match color"
+  },
+  {
+    "frame": 927,
+    "kind": "copy",
+    "label": "A strip of paper opens across the river",
+    "carry": "The riverbanks form the edges of the page",
+    "motion": "open",
+    "line": "A product launch",
+    "role": "format",
+    "readable": 941,
+    "read_until": 1009,
+    "sample": 970
+  },
+  {
+    "frame": 1038,
+    "kind": "result",
+    "label": "The printed spread separates into layers",
+    "carry": "The river divides the page into curved plates",
+    "motion": "separate plates",
+    "feature": "Launch"
+  },
+  {
+    "frame": 1072,
+    "kind": "copy",
+    "label": "Name the second format",
+    "carry": "The layers reassemble as a page",
+    "motion": "register",
+    "line": "A feature demo",
+    "role": "format",
+    "readable": 1084,
+    "read_until": 1125,
+    "sample": 1100
+  },
+  {
+    "frame": 1139,
+    "kind": "product",
+    "label": "The page editor fills the frame",
+    "carry": "The text box meets the changing edge",
+    "motion": "flatten",
+    "feature": "Feature demonstration",
+    "line": "In Layout, wrap your text",
+    "role": "example",
+    "readable": 1160,
+    "read_until": 1249,
+    "sample": 1174
+  },
+  {
+    "frame": 1188,
+    "kind": "action",
+    "label": "Push the river against the baseline",
+    "carry": "The lettering follows the water",
+    "motion": "deform"
+  },
+  {
+    "frame": 1250,
+    "kind": "result",
+    "label": "The second phrase follows the river",
+    "carry": "The last word turns blue",
+    "motion": "wrap",
+    "line": "around every bend.",
+    "role": "result",
+    "readable": 1267,
+    "read_until": 1288,
+    "sample": 1279
+  },
+  {
+    "frame": 1300,
+    "kind": "brand",
+    "label": "An envelope rises into view",
+    "carry": "An orange B seals the flap",
+    "motion": "slide"
+  },
+  {
+    "frame": 1334,
+    "kind": "action",
+    "label": "The flap opens",
+    "carry": "The seal fades as the card rises",
+    "motion": "unfold"
+  },
+  {
+    "frame": 1342,
+    "kind": "product",
+    "label": "One invitation leaves the envelope",
+    "carry": "A blue horizon divides the invitation",
+    "motion": "lift",
+    "feature": "Personalized invitations",
+    "line": "Demo Day",
+    "role": "event",
+    "readable": 1350,
+    "read_until": 1393,
+    "sample": 1367
+  },
+  {
+    "frame": 1394,
+    "kind": "copy",
+    "label": "Move in on the invitation",
+    "carry": "Keep the button under the greeting",
+    "motion": "enlarge",
+    "line": "You’re invited",
+    "role": "example",
+    "readable": 1396,
+    "read_until": 1493,
+    "sample": 1401
+  },
+  {
+    "frame": 1410,
+    "kind": "action",
+    "label": "Change the recipient",
+    "carry": "Each name follows its address",
+    "motion": "replace"
+  },
+  {
+    "frame": 1494,
+    "kind": "result",
+    "label": "Invitations multiply",
+    "carry": "The grid of cards gives way to one envelope",
+    "motion": "multiply"
+  },
+  {
+    "frame": 1524,
+    "kind": "effect",
+    "label": "One envelope scatters across the frame",
+    "carry": "Each copy becomes a point of light",
+    "motion": "distribute"
+  },
+  {
+    "frame": 1552,
+    "kind": "result",
+    "label": "The envelopes form a number",
+    "carry": "Follow the last zero",
+    "motion": "form type",
+    "line": "1,200",
+    "role": "count",
+    "readable": 1573,
+    "read_until": 1601,
+    "sample": 1587
+  },
+  {
+    "frame": 1601,
+    "kind": "copy",
+    "label": "The last zero becomes the first letter",
+    "carry": "Hold the inner contour of the O",
+    "motion": "reshape",
+    "line": "Or an explainer",
+    "role": "format",
+    "readable": 1623,
+    "read_until": 1656,
+    "sample": 1639
+  },
+  {
+    "frame": 1656,
+    "kind": "effect",
+    "label": "Turn the O into an eclipse",
+    "carry": "The Sun moves behind the Moon",
+    "motion": "occlude"
+  },
+  {
+    "frame": 1695,
+    "kind": "product",
+    "label": "Ask a question",
+    "carry": "Follow the Moon across the solar disk",
+    "motion": "reveal",
+    "feature": "Visual explainer",
+    "line": "Why don’t we see an eclipse every month?",
+    "role": "question",
+    "readable": 1730,
+    "read_until": 1816,
+    "sample": 1770
+  },
+  {
+    "frame": 1830,
+    "kind": "action",
+    "label": "Travel through the corona",
+    "carry": "See the orbit from above",
+    "motion": "change viewpoint"
+  },
+  {
+    "frame": 1907,
+    "kind": "action",
+    "label": "Turn the orbit edge on",
+    "carry": "The two planes meet at about five degrees",
+    "motion": "incline",
+    "line": "5°",
+    "role": "orbit inclination",
+    "readable": 1936,
+    "read_until": 1976,
+    "sample": 1956
+  },
+  {
+    "frame": 1985,
+    "kind": "result",
+    "label": "The shadow misses Earth",
+    "carry": "Follow the upper edge of the shadow",
+    "motion": "pass"
+  },
+  {
+    "frame": 2020,
+    "kind": "action",
+    "label": "Turn to a new alignment",
+    "carry": "The Moon travels along the ellipse",
+    "motion": "revolve"
+  },
+  {
+    "frame": 2071,
+    "kind": "result",
+    "label": "The shadow touches Earth",
+    "carry": "Follow the contact point",
+    "motion": "align"
+  },
+  {
+    "frame": 2084,
+    "kind": "result",
+    "label": "Approach the atmosphere",
+    "carry": "The dark spot turns into a silhouette",
+    "motion": "dive"
+  },
+  {
+    "frame": 2142,
+    "kind": "result",
+    "label": "See totality from the ground",
+    "carry": "The bright ring gives way to circular ripples",
+    "motion": "match circle"
+  },
+  {
+    "frame": 2200,
+    "kind": "action",
+    "label": "Ice grows across the symbol",
+    "carry": "The crystal edges advance toward the burner",
+    "motion": "freeze",
+    "feature": "Sound design"
+  },
+  {
+    "frame": 2240,
+    "kind": "action",
+    "label": "A burner ignites",
+    "carry": "The flame lifts a balloon in the next panel",
+    "motion": "split screen"
+  },
+  {
+    "frame": 2274,
+    "kind": "action",
+    "label": "The neon sign takes over",
+    "carry": "Watch the first stroke of the sign",
+    "motion": "slide",
+    "line": "ラーメン",
+    "role": "example",
+    "readable": 2299,
+    "read_until": 2312,
+    "sample": 2304
+  },
+  {
+    "frame": 2312,
+    "kind": "result",
+    "label": "A tube hits the puddle and rewrites the sign",
+    "carry": "The sign becomes the first shot under the playhead",
+    "motion": "redraw",
+    "line": "RAMEN",
+    "role": "example",
+    "readable": 2394,
+    "read_until": 2444,
+    "sample": 2397
+  },
+  {
+    "frame": 2400,
+    "kind": "product",
+    "label": "The sign recedes into a timeline",
+    "carry": "The playhead stays centered over the waveform",
+    "motion": "pull back",
+    "feature": "Editing"
+  },
+  {
+    "frame": 2450,
+    "kind": "action",
+    "label": "Pictures travel past the playhead",
+    "carry": "The ball, tunnel, Earth, river and bubble pass in sequence",
+    "motion": "scroll"
+  },
+  {
+    "frame": 2553,
+    "kind": "effect",
+    "label": "The print grows to fill the screen",
+    "carry": "Orange droplets return around the white letters",
+    "motion": "match frame"
+  },
+  {
+    "frame": 2600,
+    "kind": "product",
+    "label": "Show the ink value below the print",
+    "carry": "Keep the word in place while the code changes",
+    "motion": "lift",
+    "feature": "Editable code",
+    "line": "ink = \"Cobalt\"",
+    "role": "before",
+    "readable": 2653,
+    "read_until": 2713,
+    "sample": 2674
+  },
+  {
+    "frame": 2684,
+    "kind": "action",
+    "label": "Select the value and type five letters",
+    "carry": "The blue selection gives way to coral type",
+    "motion": "replace"
+  },
+  {
+    "frame": 2735,
+    "kind": "result",
+    "label": "The new ink washes over the print",
+    "carry": "The letters stay white",
+    "motion": "recolor",
+    "line": "ink = \"Coral\"",
+    "role": "after",
+    "readable": 2742,
+    "read_until": 2787,
+    "sample": 2768
+  },
+  {
+    "frame": 2787,
+    "kind": "effect",
+    "label": "Diagonal bands clear the page",
+    "carry": "Orange carries into the mark",
+    "motion": "wipe"
+  },
+  {
+    "frame": 2800,
+    "kind": "product",
+    "label": "Show the plugin name on paper",
+    "carry": "Glass petals open over the name",
+    "motion": "unfold",
+    "feature": "Plugins",
+    "line": "boring-video",
+    "role": "plugin",
+    "readable": 2822,
+    "read_until": 2875,
+    "sample": 2844
+  },
+  {
+    "frame": 2875,
+    "kind": "product",
+    "label": "Introduce the first host",
+    "carry": "The blue petals move to the left",
+    "motion": "open",
+    "line": "Codex",
+    "role": "host",
+    "readable": 2888,
+    "read_until": 2988,
+    "sample": 2905
+  },
+  {
+    "frame": 2911,
+    "kind": "product",
+    "label": "Show both hosts",
+    "carry": "The orange folds lead into the gallery",
+    "motion": "divide",
+    "line": "Claude Code",
+    "role": "host",
+    "readable": 2934,
+    "read_until": 2988,
+    "sample": 2960
+  },
+  {
+    "frame": 3000,
+    "kind": "copy",
+    "label": "Filmstrips frame the first title",
+    "carry": "The two strips move in opposite directions",
+    "motion": "rotate",
+    "line": "First frame.",
+    "role": "opening",
+    "readable": 3009,
+    "read_until": 3083,
+    "sample": 3040
+  },
+  {
+    "frame": 3083,
+    "kind": "copy",
+    "label": "Replace the title between the strips",
+    "carry": "The second phrase takes the same baseline",
+    "motion": "roll",
+    "line": "Final cut.",
+    "role": "edit",
+    "readable": 3094,
+    "read_until": 3182,
+    "sample": 3130
+  },
+  {
+    "frame": 3182,
+    "kind": "copy",
+    "label": "Turn the last title orange",
+    "carry": "The accent matches the play symbols",
+    "motion": "roll",
+    "line": "One prompt.",
+    "role": "promise",
+    "readable": 3194,
+    "read_until": 3244,
+    "sample": 3215
+  },
+  {
+    "frame": 3250,
+    "kind": "effect",
+    "label": "Return to the chrome tunnel",
+    "carry": "The triangle points into the center of the B",
+    "motion": "fly through"
+  },
+  {
+    "frame": 3375,
+    "kind": "effect",
+    "label": "The tunnel closes into the symbol",
+    "carry": "The chrome gives way to solid orange",
+    "motion": "mask"
+  },
+  {
+    "frame": 3400,
+    "kind": "brand",
+    "label": "The mark opens into the name",
+    "carry": "The name moves up to make room below",
+    "motion": "unfold",
+    "line": "boring-video",
+    "role": "sign-off",
+    "readable": 3438,
+    "read_until": 3600,
+    "sample": 3447
+  },
+  {
+    "frame": 3452,
+    "kind": "copy",
+    "label": "The creator credit fades in",
+    "carry": "Keep the credit below the closing line",
+    "motion": "fade and rise",
+    "line": "Created by Rokas Rudzianskas",
+    "role": "creator",
+    "readable": 3465,
+    "read_until": 3600,
+    "sample": 3476
+  },
+  {
+    "frame": 3486,
+    "kind": "brand",
+    "label": "The closing line settles under the name",
+    "carry": "Hold the mark through the final frame",
+    "motion": "settle",
+    "line": "Anything but boring.",
+    "role": "tagline",
+    "readable": 3497,
+    "read_until": 3600,
+    "sample": 3545
+  }
+]

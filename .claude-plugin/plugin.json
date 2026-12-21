@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "boring-video",
+  "displayName": "boring-video",
+  "version": "3.0.0",
+  "icon": "./docs/brand/mark-512.png",
+  "description": "Make launch films, product updates and visual explainers with a coding agent. Includes boring-video-studio for motion design, music, sound effects and review, plus a Remotion kit for existing projects.",
+  "author": {
+    "name": "Rokas Rudzianskas"
+  },
+  "license": "MIT",
+  "keywords": [
+    "boring-video",
+    "video",
+    "motion-design",
+    "launch-video",
+    "remotion",
+    "animation",
+    "interface-animation",
+    "sound-design",
+    "music"
+  ]
+}
