@@ -8,7 +8,6 @@ The boring-video edit adds a new symbol and wordmark, chrome tunnel, kinetic typ
 
 ## Source credits
 
-- Motion studies from the supplied launch film by [Leonxlnx](https://github.com/Leonxlnx), edited, retimed and composited with new material.
 - Earth clouds by Solar System Scope • https://www.solarsystemscope.com/textures/ • [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) • projected, animated and relit.
 - Photographs used under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) • cropped, animated, color graded and composited.
 - Maarten Heerlien • Nakamise-Dōri, Asakusa on a rainy evening • https://commons.wikimedia.org/wiki/File:Nakamise-D%C5%8Dri,_Asakusa_on_a_rainy_evening_%289409049063%29.jpg
