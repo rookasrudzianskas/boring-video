@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "skills" / "boring-video-studio"
 FILES = (
     "LICENSE.txt",
+    "NOTICE.txt",
     "SKILL.md",
     "agents/openai.yaml",
     "assets/listen.html",
