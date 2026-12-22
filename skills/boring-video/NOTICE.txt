@@ -1,0 +1,7 @@
+boring-video
+Created by Rokas Rudzianskas
+
+Original source code
+Copyright (c) 2026 Leonxlnx
+
+The original code is distributed under the MIT License in the accompanying LICENSE.txt file.
