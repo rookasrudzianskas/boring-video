@@ -8,7 +8,10 @@ Make a launch film, a product update or a visual explainer from a short brief. *
 
 [Watch the 60-second film](./media/boring-video-v3-launch.mp4) · [English captions](./media/boring-video-v3-launch.en.vtt) · [Animated preview](./media/boring-video-v3-launch.gif) · [Film credits](./media/boring-video-v3-launch.credits.md)
 
-[Orange film](media/boring-video-orange.mp4) · [Blue film](media/boring-video-blue.mp4)
+| Film | 24-second cut | Original short |
+| --- | --- | --- |
+| Orange | [Watch Orange](media/boring-video-orange-extended.mp4) | [Orange short](media/boring-video-orange.mp4) |
+| Blue | [Watch Blue](media/boring-video-blue-extended.mp4) | [Blue short](media/boring-video-blue.mp4) |
 
 ## Install Studio
 
@@ -48,7 +51,7 @@ Open `out/timing/index.html` to rehearse the on-screen text. For an existing Rea
 
 ## Contributing
 
-Run the following checks from the project root with the Studio dependencies installed. The [release guide](docs/release/README.md) describes the standalone archive and media checks. The launch film in `media/` uses Git LFS. If your checkout contains a pointer file, install Git LFS and run `git lfs pull` from the project root.
+Run the following checks from the project root with the Studio dependencies installed. The [release guide](docs/release/README.md) describes the standalone archive and media checks. The films in `media/` use Git LFS. If your checkout contains a pointer file, install Git LFS and run `git lfs pull` from the project root.
 
 ```sh
 python3 -m unittest discover -s evals
