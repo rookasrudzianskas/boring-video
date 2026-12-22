@@ -14,3 +14,12 @@ for name in orange blue; do
   ffmpeg -nostdin -loglevel error -y -i "../media/boring-video-$name-extended.mp4" \
     -map 0:a:0 -c:a copy -map_metadata -1 -movflags +faststart "films/$name.m4a"
 done
+
+# Build the public downloads from the small plugin distribution.
+ref=refs/heads/plugin
+if ! git rev-parse --quiet --verify "$ref" >/dev/null; then
+  ref=refs/remotes/origin/plugin
+fi
+mkdir -p downloads
+git archive --format=zip -o downloads/boring-video.zip "$ref"
+git archive --format=zip --prefix=boring-video-studio/ -o downloads/boring-video-studio.skill "$ref:skills/boring-video-studio"

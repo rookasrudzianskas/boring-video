@@ -12,8 +12,8 @@ Make a launch film, a product update or a visual explainer from a short brief. *
 
 | Film | 24-second cut | Original short |
 | --- | --- | --- |
-| Orange | [Watch Orange](media/boring-video-orange-extended.mp4) | [Orange short](media/boring-video-orange.mp4) |
-| Blue | [Watch Blue](media/boring-video-blue-extended.mp4) | [Blue short](media/boring-video-blue.mp4) |
+| Orange, 150 BPM | [Watch Orange](media/boring-video-orange-extended.mp4) | [Orange short](media/boring-video-orange.mp4) |
+| Blue, 160 BPM | [Watch Blue](media/boring-video-blue-extended.mp4) | [Blue short](media/boring-video-blue.mp4) |
 
 ## Install the plugin
 

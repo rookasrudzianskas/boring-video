@@ -7,16 +7,18 @@
   <meta name="description" content="Turn a brief into a scored, editable film with Codex or Claude Code. Watch Orange and Blue, listen to the scores and install the boring-video skill.">
   <meta name="author" content="Rokas Rudzianskas">
   <meta name="theme-color" content="#090909">
-  <meta property="og:title" content="boring-video — Make films with code.">
+  <meta property="og:title" content="boring-video — Make films with code">
   <meta property="og:description" content="Motion design, original sound and editable films for Codex and Claude Code.">
   <meta property="og:image" content="/assets/orange.jpg">
+  <meta property="og:url" content="https://boring-video.vercel.app/">
+  <link rel="canonical" href="https://boring-video.vercel.app/">
   <link rel="icon" href="/assets/mark-512.png">
   <link rel="preload" href="/assets/geist.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/loop.jpg" as="image">
-  <link rel="stylesheet" href="/style.css">
-  <script defer src="/peaks.js"></script>
-  <script defer src="/site.js"></script>
+  <link rel="stylesheet" href="/style.css?v=31">
+  <script defer src="/peaks.js?v=31"></script>
+  <script defer src="/site.js?v=31"></script>
 </head>
 <body>
   <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -35,7 +37,7 @@
   <header id="top" class="wrap">
     <a class="logo" href="#top"><img src="/assets/lockup-dark.svg" width="178" height="31" alt="boring-video"></a>
     <nav aria-label="Main"><a href="#films">Films</a><a href="#process">How it works</a><a href="#install">Install</a></nav>
-    <a class="github" href="https://github.com/rookasrudzianskas/boring-video" aria-label="Open the private GitHub repository" title="Private repository · Access required"><svg><use href="#github"/></svg>GitHub<svg class="sm"><use href="#up"/></svg></a>
+    <a class="github" href="https://github.com/rookasrudzianskas/boring-video" aria-label="Open the GitHub repository" title="View the public repository"><svg><use href="#github"/></svg>GitHub<svg class="sm"><use href="#up"/></svg></a>
   </header>
   <main id="main">
     <section class="intro wrap" aria-label="boring-video">
@@ -45,21 +47,22 @@
         <button class="round ambient" aria-label="Pause background animation"><svg><use href="#pause"/></svg></button>
       </div>
       <div class="pitch">
-        <div class="eyebrow"><span class="pulse"></span>Motion design skill</div>
-        <h1>Make films<br><em>with code<span>.</span></em></h1>
-        <p>Give Codex or Claude Code a brief. Get an editable film with motion graphics, original music and sound effects.</p>
+        <div class="eyebrow">Motion design for coding agents</div>
+        <h1>Make films<br><em>with code</em></h1>
+        <p>Turn a brief into an editable film with Codex or Claude Code. Direct the motion, score the cut and keep the source.</p>
         <div class="actions">
-          <button class="pill primary" data-play="orange"><svg><use href="#play"/></svg>Watch film<span class="runtime">0:24</span></button>
-          <a href="#install" class="pill secondary">Get the skill<svg><use href="#down"/></svg></a>
+          <button class="pill primary" data-play="orange"><svg><use href="#play"/></svg><span id="watch-label">Play Orange</span><span class="runtime">0:24</span></button>
+          <a href="#install" class="pill secondary">Install plugin<svg><use href="#down"/></svg></a>
         </div>
       </div>
     </section>
     <div class="wrap deck" role="group" aria-label="Listen to the two original scores">
-      <audio id="audio" preload="none" src="/films/orange.m4a"></audio>
+      <audio id="audio" preload="none" src="/films/orange.m4a?v=31"></audio>
       <button class="round audio-play" aria-label="Play Orange score"><svg><use href="#play"/></svg></button>
+      <div class="score-art"><img alt="" src="/assets/orange.jpg" width="70" height="46"></div>
       <div class="track" aria-live="polite">
         <b id="track-name">Orange</b>
-        <small>Original score</small>
+        <small id="tempo">150 BPM</small>
       </div>
       <div class="scrub">
         <canvas aria-hidden="true"></canvas>
@@ -74,7 +77,7 @@
     </div>
     <section class="wrap block" id="films">
       <div class="heading">
-        <h2>Films<span>.</span></h2>
+        <h2>Films</h2>
         <div class="switch" id="cuts" role="group" aria-label="Film length">
           <button aria-pressed="true" data-cut="extended">Extended</button><button aria-pressed="false" data-cut="short">Shorts</button>
         </div>
@@ -82,18 +85,18 @@
       <div class="gallery">
         <button class="movie" data-film="orange">
           <span class="poster"><img loading="lazy" src="/assets/orange.jpg" alt="" width="1440" height="810"><span class="watch"><svg><use href="#play"/></svg></span><time>0:24</time></span>
-          <span class="caption"><span>Orange</span><small>Kinetic type &amp; particles</small></span>
+          <span class="caption"><span>Orange</span><small>Kinetic type / 150 BPM</small></span>
         </button>
         <button class="movie" data-film="blue">
-          <span class="poster"><img loading="lazy" src="/assets/blue.jpg" alt="" width="1440" height="810"><span class="watch"><svg><use href="#play"/></svg></span><time>0:24</time></span>
-          <span class="caption"><span>Blue</span><small>Halftone &amp; interface motion</small></span>
+          <span class="poster"><img loading="lazy" src="/assets/blue.jpg?v=31" alt="" width="1440" height="810"><span class="watch"><svg><use href="#play"/></svg></span><time>0:24</time></span>
+          <span class="caption"><span>Blue</span><small>3D motion / 160 BPM</small></span>
         </button>
       </div>
     </section>
     <section class="wrap block process" id="process">
       <div>
-        <div class="eyebrow"><span class="pulse"></span>How it works</div>
-        <h2>Start with<br><em>a brief<span>.</span></em></h2>
+        <div class="eyebrow">How it works</div>
+        <h2>Start with<br><em>a brief</em></h2>
         <button class="copy text-link" data-copy="brief"><svg><use href="#copy"/></svg><span>Copy example brief</span></button>
       </div>
       <div class="steps">
@@ -104,9 +107,13 @@
     </section>
     <section class="wrap block install" id="install">
       <div>
-        <div class="eyebrow"><span class="pulse"></span>Install</div>
-        <h2>Get the skill<span>.</span></h2>
-        <p>Choose your agent and run the commands below. You’ll need access to the <a href="https://github.com/rookasrudzianskas/boring-video">private GitHub repository</a>.</p>
+        <div class="eyebrow">Version 3.1</div>
+        <h2>Get the plugin</h2>
+        <p>Install both skills in one go. Use Studio for a new film or the Remotion kit for a React project.</p>
+        <div class="downloads">
+          <a class="pill primary" href="/downloads/boring-video.zip" download><svg><use href="#down"/></svg>Plugin ZIP</a>
+          <a class="pill secondary" href="/downloads/boring-video-studio.skill" download><svg><use href="#down"/></svg>Studio skill</a>
+        </div>
       </div>
       <div class="setup">
         <div class="setup-head">
@@ -115,11 +122,10 @@
           </div>
           <button class="copy text-link" data-copy="commands"><svg><use href="#copy"/></svg><span>Copy</span></button>
         </div>
-        <pre tabindex="0"><code id="commands">git clone https://github.com/rookasrudzianskas/boring-video.git
-cd boring-video
-npx skills add . --skill boring-video-studio -a codex</code></pre>
-        <p id="instructions">Run in a terminal with Git and Node.js. Install globally when prompted to use Studio across projects.</p>
-        <p>For local renders, install Python 3.10+ and FFmpeg with ffprobe.</p>
+        <pre tabindex="0"><code id="commands">codex plugin marketplace add rookasrudzianskas/boring-video --ref plugin
+codex plugin add boring-video@boring-video</code></pre>
+        <p id="instructions" aria-live="polite">Run both lines in a terminal with the Codex CLI. Open a new session and ask for <code>$boring-video-studio</code>.</p>
+        <p>Local rendering uses Python 3.10+ and FFmpeg with ffprobe.</p>
       </div>
     </section>
   </main>

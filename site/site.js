@@ -120,8 +120,16 @@ all('.transport button').forEach(button => {
     const wasPlaying = !audio.paused;
     audio.pause();
     track = other(track);
+    document.body.dataset.track = track;
+    $('#tempo').textContent = track === 'blue' ? '160 BPM' : '150 BPM';
+    $('#watch-label').textContent = 'Play ' + title(track);
+    $('.score-art img').src = '/assets/' + track + '.jpg?v=31';
+    all('[data-play]').forEach(control => {
+      control.dataset.play = track;
+      control.setAttribute('aria-label', 'Play the extended ' + title(track) + ' film');
+    });
     $('#track-name').textContent = title(track);
-    audio.src = '/films/' + track + '.m4a';
+    audio.src = '/films/' + track + '.m4a?v=31';
     audioState();
     if (wasPlaying) playScore();
   };
@@ -136,9 +144,9 @@ function updateGallery(button) {
   select('#cuts', button);
   for (const card of all('.movie')) {
     const color = card.dataset.film;
-    $('img', card).src = '/assets/' + color + (cut === 'short' ? '-short' : '') + '.jpg';
+    $('img', card).src = '/assets/' + color + (cut === 'short' ? '-short' : '') + '.jpg?v=31';
     $('time', card).textContent = cut === 'extended' ? '0:24' : color === 'orange' ? '0:07' : '0:08';
-    card.setAttribute('aria-label', 'Play ' + title(color) + ' · ' + cut + ' cut');
+    card.setAttribute('aria-label', 'Play ' + title(color) + ' / ' + cut + ' cut');
   }
 }
 all('#cuts button').forEach(button => button.onclick = () => updateGallery(button));
@@ -146,14 +154,14 @@ function watch(color, version) {
   audio.pause();
   const extended = version === 'extended';
   current = { color, version };
-  $('#film-title').textContent = title(color) + ' · ' + (extended ? 'Extended' : 'Short');
+  $('#film-title').textContent = title(color) + ' / ' + (extended ? 'Extended' : 'Short');
   $('#alternate').textContent = extended ? 'Watch short cut' : 'Watch extended cut';
   $('#another').firstChild.textContent = 'Play ' + title(other(color)) + ' ';
   $('#play-error').hidden = true;
   if (!player.open) player.showModal();
   ambientState();
-  screenFilm.poster = '/assets/' + color + (extended ? '' : '-short') + '.jpg';
-  screenFilm.src = '/films/' + color + (extended ? '-extended' : '') + '.mp4';
+  screenFilm.poster = '/assets/' + color + (extended ? '' : '-short') + '.jpg?v=31';
+  screenFilm.src = '/films/' + color + (extended ? '-extended' : '') + '.mp4?v=31';
   screenFilm.play().catch(err => {
     if (err.name === 'NotSupportedError') {
       const fallback = $('#play-error');
@@ -186,11 +194,24 @@ const code = $('#commands');
 const codex = code.textContent;
 all('#agents button').forEach(button => button.onclick = () => {
   select('#agents', button);
-  code.textContent = button.dataset.agent === 'codex' ? codex : codex.replace('-a codex', '-a claude-code');
+  const useCodex = button.dataset.agent === 'codex';
+  code.textContent = useCodex ? codex : 'claude plugin marketplace add rookasrudzianskas/boring-video#plugin\nclaude plugin install boring-video@boring-video';
+  const invocation = document.createElement('code');
+  invocation.textContent = useCodex ? '$boring-video-studio' : '/boring-video:boring-video-studio';
+  $('#instructions').replaceChildren(
+    useCodex ? 'Run both lines in a terminal with the Codex CLI. Open a new session and ask for ' : 'Run both lines in a terminal with Claude Code. Start a new session and type ',
+    invocation, useCodex ? '.' : ' followed by your brief.'
+  );
 });
 all('.copy').forEach(button => {
   const label = $('span', button);
   const initial = label.textContent;
+  if (button.dataset.copy === 'commands') {
+    all('#agents button').forEach(agent => agent.addEventListener('click', () => {
+      label.textContent = initial;
+      icon(button, 'copy');
+    }));
+  }
   let timeout;
   button.onclick = async () => {
     const content = document.getElementById(button.dataset.copy);
