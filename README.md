@@ -8,6 +8,8 @@ Make a launch film, a product update or a visual explainer from a short brief. *
 
 [Watch the 60-second film](./media/boring-video-v3-launch.mp4) · [English captions](./media/boring-video-v3-launch.en.vtt) · [Animated preview](./media/boring-video-v3-launch.gif) · [Film credits](./media/boring-video-v3-launch.credits.md)
 
+[Orange film](media/boring-video-orange.mp4) · [Blue film](media/boring-video-blue.mp4)
+
 ## Install Studio
 
 The local plugin and marketplace both use the identifier `boring-video`. The plugin includes two skills.

@@ -22,9 +22,13 @@ _drafts/
 /boring-video-studio.zip
 /boring-video-studio.skill
 
-# Track the four verified launch assets only.
+# Published launch and showcase films
 /media/*
 !/media/boring-video-v3-launch.mp4
 !/media/boring-video-v3-launch.gif
 !/media/boring-video-v3-launch.en.vtt
 !/media/boring-video-v3-launch.credits.md
+!/media/boring-video-orange.mp4
+!/media/boring-video-blue.mp4
+!/media/boring-video-orange-extended.mp4
+!/media/boring-video-blue-extended.mp4

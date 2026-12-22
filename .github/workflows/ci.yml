@@ -213,12 +213,14 @@ jobs:
       - name: Verify the launch film pointer and media checksums
         run: |
           film="media/boring-video-v3-launch.mp4"
-          bad="$(git ls-files | grep -iE '\.(wav|mp3|flac|ogg|m4a|aac|aif|aiff|opus|mp4|mov|m4v|webm|mkv)$' | grep -Fvx "$film" || true)"
+          bad="$(git ls-files | grep -iE '\.(wav|mp3|flac|ogg|m4a|aac|aif|aiff|opus|mp4|mov|m4v|webm|mkv)$' | grep -Fvx "$film" | grep -Ev '^media/boring-video-(orange|blue)(-extended)?[.]mp4$' || true)"
           if [ -n "$bad" ]; then
             while IFS= read -r f; do echo "::error file=$f::unexpected audio or video tracked by git"; done <<< "$bad"
             exit 1
           fi
-          git show ":$film" | git lfs pointer --check --strict --stdin
+          for asset in media/boring-video-*.mp4; do
+            git show ":$asset" | git lfs pointer --check --strict --stdin
+          done
           oid="$(git show ":$film" | sed -n 's/^oid sha256://p')"
           grep -Fx "$oid  ${film#media/}" docs/release/v3.0.0.sha256
           (cd media && grep -vE '\.mp4$' ../docs/release/v3.0.0.sha256 | sha256sum --check -)

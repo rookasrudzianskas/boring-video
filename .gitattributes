@@ -38,5 +38,5 @@
 *.skill binary
 *.npy   binary
 
-# Keep the original launch film in Git LFS.
-media/boring-video-v3-launch.mp4 filter=lfs diff=lfs merge=lfs -text
+# Keep the original films in Git LFS.
+media/boring-video-*.mp4 filter=lfs diff=lfs merge=lfs -text
