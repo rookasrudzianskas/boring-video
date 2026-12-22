@@ -2,6 +2,8 @@
 
 Created by **Rokas Rudzianskas**
 
+[Visit boring-video](https://boring-video.vercel.app) · [Website source and local setup](site/README.md)
+
 ![boring-video, motion design for coding agents](docs/brand/x-header.png)
 
 Make a launch film, a product update or a visual explainer from a short brief. **boring-video-studio** covers scripting, motion design, music, sound effects and review. **boring-video** also includes a Remotion kit for React projects.

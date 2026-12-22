@@ -213,7 +213,7 @@ jobs:
       - name: Verify the launch film pointer and media checksums
         run: |
           film="media/boring-video-v3-launch.mp4"
-          bad="$(git ls-files | grep -iE '\.(wav|mp3|flac|ogg|m4a|aac|aif|aiff|opus|mp4|mov|m4v|webm|mkv)$' | grep -Fvx "$film" | grep -Ev '^media/boring-video-(orange|blue)(-extended)?[.]mp4$' || true)"
+          bad="$(git ls-files | grep -iE '\.(wav|mp3|flac|ogg|m4a|aac|aif|aiff|opus|mp4|mov|m4v|webm|mkv)$' | grep -Fvx "$film" | grep -Fvx "site/assets/loop.mp4" | grep -Ev '^media/boring-video-(orange|blue)(-extended)?[.]mp4$' || true)"
           if [ -n "$bad" ]; then
             while IFS= read -r f; do echo "::error file=$f::unexpected audio or video tracked by git"; done <<< "$bad"
             exit 1

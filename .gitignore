@@ -32,3 +32,8 @@ _drafts/
 !/media/boring-video-blue.mp4
 !/media/boring-video-orange-extended.mp4
 !/media/boring-video-blue-extended.mp4
+
+# Generated playback copies and local Vercel data
+/site/films/
+/site/.vercel/
+/site/.env*
