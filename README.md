@@ -15,24 +15,33 @@ Make a launch film, a product update or a visual explainer from a short brief. *
 | Orange | [Watch Orange](media/boring-video-orange-extended.mp4) | [Orange short](media/boring-video-orange.mp4) |
 | Blue | [Watch Blue](media/boring-video-blue-extended.mp4) | [Blue short](media/boring-video-blue.mp4) |
 
-## Install Studio
+## Install the plugin
 
-The local plugin and marketplace both use the identifier `boring-video`. The plugin includes two skills.
+The public [plugin branch](https://github.com/rookasrudzianskas/boring-video/tree/plugin) ships both skills without the films. Pick your agent and run its commands in a terminal.
 
-| Skill | Choose it for |
-| --- | --- |
-| [`boring-video-studio`](skills/boring-video-studio/SKILL.md) | New films, effects, sound and review |
-| [`boring-video`](skills/boring-video/SKILL.md) | Remotion projects and reusable motion components |
-
-**Local plugin.** Open your coding agent in the extracted project folder. Use the local marketplace at `./` and select **boring-video**. In Claude Code, run `/plugin marketplace add ./`, followed by `/plugin install boring-video@boring-video`. Codex can discover both skills from the [local marketplace](.agents/plugins/marketplace.json).
-
-**Standalone Studio.** In an agent that accepts skill archives, import `boring-video-studio.skill`. For a directory-based install, copy the complete [boring-video-studio folder](skills/boring-video-studio) into the agent’s skills directory. The Studio package works independently of the film and Remotion kit.
-
-To list the skills before installing either one, run this from the project root with Node.js available.
+### Codex
 
 ```sh
-npx skills add . --list
+codex plugin marketplace add rookasrudzianskas/boring-video --ref plugin
+codex plugin add boring-video@boring-video
 ```
+
+Start a new session and ask Codex to use `$boring-video-studio`.
+
+### Claude Code
+
+```sh
+claude plugin marketplace add rookasrudzianskas/boring-video#plugin
+claude plugin install boring-video@boring-video
+```
+
+Start a new session and enter `/boring-video:boring-video-studio` followed by a brief.
+
+### Downloads
+
+[Complete plugin ZIP](https://boring-video.vercel.app/downloads/boring-video.zip) · [Standalone Studio skill](https://boring-video.vercel.app/downloads/boring-video-studio.skill)
+
+The [Studio skill](skills/boring-video-studio/SKILL.md) handles new films, motion design and sound. The [Remotion skill](skills/boring-video/SKILL.md) adds reusable components and a React project kit. You can also install from a checkout using the local marketplace at `./`.
 
 ## Try a brief
 

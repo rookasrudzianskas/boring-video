@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "boring-video",
-  "version": "3.0.0",
-  "description": "Make launch films, product updates and visual explainers with a coding agent. Includes boring-video-studio for motion design, music, sound effects and review, plus a Remotion kit for existing projects.",
+  "version": "3.1.0",
+  "description": "Create editable launch films, product updates and explainers with kinetic type, motion graphics, original music and sound effects. Includes a Remotion kit for React.",
   "author": {
     "name": "Rokas Rudzianskas"
   },
@@ -22,7 +22,7 @@
     "com.openai": {
       "interface": {
         "displayName": "boring-video",
-        "shortDescription": "Create launch films, product updates and visual explainers.",
+        "shortDescription": "Turn a brief into an editable film with an original score.",
         "longDescription": "Give boring-video-studio a brief. Shape the script, animate each shot and mix the score with sound effects. Review the finished film and keep the editable source. The plugin also includes a Remotion kit for React projects.",
         "developerName": "Rokas Rudzianskas",
         "category": "Productivity",
@@ -31,14 +31,17 @@
           "Write"
         ],
         "defaultPrompt": [
-          "Use boring-video-studio to make a launch video for this app.",
-          "Use boring-video-studio to turn the latest release notes into a short update.",
-          "Use boring-video-studio to show why solar eclipses are rare."
+          "Use boring-video-studio to make a 12-second launch film from this screen recording.",
+          "Score a product reveal at 150 BPM and time each cut to the beat.",
+          "Use boring-video to animate a feature tour in my Remotion project."
         ],
         "brandColor": "#FF4826",
         "composerIcon": "./docs/brand/mark-512.png",
-        "logo": "./docs/brand/avatar.png"
+        "logo": "./docs/brand/avatar.png",
+        "websiteURL": "https://boring-video.vercel.app"
       }
     }
-  }
+  },
+  "homepage": "https://boring-video.vercel.app",
+  "repository": "https://github.com/rookasrudzianskas/boring-video"
 }

@@ -2,9 +2,9 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "boring-video",
   "displayName": "boring-video",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "icon": "./docs/brand/mark-512.png",
-  "description": "Make launch films, product updates and visual explainers with a coding agent. Includes boring-video-studio for motion design, music, sound effects and review, plus a Remotion kit for existing projects.",
+  "description": "Create editable launch films, product updates and explainers with kinetic type, motion graphics, original music and sound effects. Includes a Remotion kit for React.",
   "author": {
     "name": "Rokas Rudzianskas"
   },
@@ -19,5 +19,7 @@
     "interface-animation",
     "sound-design",
     "music"
-  ]
+  ],
+  "homepage": "https://boring-video.vercel.app",
+  "repository": "https://github.com/rookasrudzianskas/boring-video"
 }
